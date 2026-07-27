@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demogithubpractice.DemoGithubPracticeClassController">
+   <children>
+      <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Text" />
+      <Text layoutX="153.0" layoutY="46.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Sign In" wrappingWidth="205.13671875" />
+      <ComboBox fx:id="PickUserCB" layoutX="143.0" layoutY="121.0" prefWidth="150.0" promptText="Pick your user" />
+   </children>
+</AnchorPane>
